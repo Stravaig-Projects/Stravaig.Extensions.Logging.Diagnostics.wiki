@@ -5,6 +5,7 @@ Stravaig.Extensions.Logging.Diagnostics is a logger for use in tests so that the
 * [[Logger injection to class under test]]
 * [[Setting up a LoggerFactory]]
 * [[Using a LoggerFactory with a static class]]
+* [[Setting up a WepApplicationFactory to use the Capture Logger]]
 
 
 ## Examining the logs
