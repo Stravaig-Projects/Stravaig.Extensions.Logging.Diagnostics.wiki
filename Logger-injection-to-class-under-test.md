@@ -1,5 +1,3 @@
-# Logger injection to class under test
-
 If you just need to inject a logger into the class you are testing then you can simply create an instance of a `TestCaptureLogger` and inject it in.
 
 For example, say you need to test a service class that takes a logger. The class might look something like this:
