@@ -18,6 +18,5 @@ logs[1].LogLevel.ShouldBe(LogLevel.Warning);
 
 ### See also
 
-### See also
-
+* [LogLevel](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.logging.loglevel?view=dotnet-plat-ext-6.0)
 * [Shouldly Documentation](https://docs.shouldly.io)
