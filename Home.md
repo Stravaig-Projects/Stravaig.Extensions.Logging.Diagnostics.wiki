@@ -10,8 +10,11 @@ Stravaig.Extensions.Logging.Diagnostics is a logger for use in tests so that the
 
 ## Examining the logs
 
+### LogEntry
+
+* [[Exception|LogEntry.Exception]]
+
 ### TestCaptureLogger
-* [[Properties|TestCaptureLogger Properties]]
 * [[GetLogs()|TestCaptureLogger.GetLogs]]
 * [[GetLogEntriesWithExceptions()|TestCaptureLogger.GetLogEntriesWithExceptions]]
 
