@@ -1,7 +1,3 @@
-The Properties on `LogEntry` are:
-
-### Exception
-
 The exception that was passed into the logger.
 
 e.g.
