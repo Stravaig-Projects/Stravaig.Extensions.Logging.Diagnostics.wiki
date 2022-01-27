@@ -11,7 +11,7 @@ and in the test:
 log.Properties.First(kvp => kvp.Key == "Total").Value.ShouldBe(24);
 ```
 
-From v1.2 there is an easier way to get access to these properties, via [[`PropertiesDictionary`|LogEntry.PropertyDictionary]]
+From v1.2 there is an easier way to get access to these properties, via [[PropertiesDictionary|LogEntry.PropertyDictionary]]
 
 ---
 
